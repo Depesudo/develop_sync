@@ -1,0 +1,13 @@
+# 本机记录、环境变量和个人配置
+*.local.md
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+
+# 嵌入式工程的本地构建输出
+.pio/
+build/
+cmake-build-*/
